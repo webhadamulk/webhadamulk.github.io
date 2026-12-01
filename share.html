@@ -199,7 +199,7 @@ function platCell(s, p) {
       ${p !== 'story' ? (safe(link) ? `<div class="link"><a href="${esc(link)}" target="_blank" rel="noopener">Post link ↗</a></div>` : `<div class="link"><input placeholder="Post link එක paste කරන්න" data-lid="${esc(s.id)}" data-p="${p}" inputmode="url"><button class="btn" data-savelink="${esc(s.id)}" data-p="${p}" type="button">Save</button></div>`) : ''}
       <button class="again" type="button" data-again="${esc(s.id)}" data-p="${p}">වැරදීමක්ද? Undo</button></div>`;
   }
-  const label = ready(s) ? `Share → ${name}` : `${name} · ලෑස්ති වෙනවා…`;
+  const label = `Share → ${name}`;
   return `<div class="pl"><button class="btn share ${p}" type="button" data-share="${esc(s.id)}" data-p="${p}">${esc(label)}</button>${s._manual === p ? `<button class="btn" type="button" data-manual="${esc(s.id)}" data-p="${p}">✓ ${esc(name)} එකට දැම්මා</button>` : ''}</div>`;
 }
 
