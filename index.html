@@ -97,6 +97,21 @@ select { font: inherit; font-size: 14px; padding: 11px 12px; border-radius: 12px
 @media (prefers-color-scheme: dark) { .dl { color: #a5b4fc } }
 .empty { margin-top: 26px; padding: 26px; border: 1px dashed var(--line); border-radius: var(--radius); text-align: center; color: var(--muted) }
 
+/* posts */
+.pgrid { margin-top: 22px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 18px }
+.slides { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; aspect-ratio: 4 / 5; background: #1e1b6b; scrollbar-width: none }
+.slides::-webkit-scrollbar { display: none }
+.slides img { flex: 0 0 100%; width: 100%; height: 100%; object-fit: cover; scroll-snap-align: start; display: block; min-width: 0 }
+.pmedia { position: relative }
+.nav { position: absolute; top: 50%; transform: translateY(-50%); width: 40px; height: 40px; border-radius: 50%; border: 0; background: rgba(255,255,255,.92); color: var(--brand-deep); font-size: 20px; font-weight: 800; cursor: pointer; box-shadow: 0 6px 16px rgba(0,0,0,.25) }
+.nav.p { left: 8px } .nav.n { right: 8px }
+.nav:focus-visible { outline: 3px solid #5eead4 }
+.cnt { position: absolute; top: 10px; right: 10px; font-size: 12px; font-weight: 700; color: #fff; background: rgba(0,0,0,.5); padding: 4px 8px; border-radius: 999px; font-variant-numeric: tabular-nums }
+.cap { margin: 0; font-size: 14px; color: var(--muted); white-space: pre-wrap; overflow-wrap: anywhere }
+.cap.clamp { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden }
+.more { justify-self: start; font: inherit; font-size: 13px; font-weight: 700; color: var(--brand); background: none; border: 0; padding: 0; cursor: pointer }
+@media (prefers-color-scheme: dark) { .more { color: #a5b4fc } }
+
 /* contact */
 .contact { margin-block: 36px 40px; background: var(--surface); border: 1px solid var(--line); border-radius: 20px; padding: 26px; display: grid; gap: 18px; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr) }
 .contact h2 { margin: 0; font-size: 24px; line-height: 1.25; text-wrap: balance }
@@ -120,6 +135,7 @@ footer { padding-block: 0 30px; color: var(--muted); font-size: 13px; display: f
       <a class="logo" href="./"><img src="assets/mark.svg" alt="">Web <em>Hadamu</em></a>
       <nav class="links" aria-label="Main">
         <a href="#videos">Videos</a>
+        <a href="#posts">Posts</a>
         <a href="#contact">Contact</a>
         <a class="hide-sm" href="https://wa.me/94784190850?text=%E0%B6%86%E0%B6%BA%E0%B7%94%E0%B6%B6%E0%B7%9D%E0%B7%80%E0%B6%B1%E0%B7%8A%20Web%20Hadamu%21%20%E0%B6%B8%E0%B6%A7%20website%20%E0%B6%91%E0%B6%9A%E0%B6%9A%E0%B7%8A%20%E0%B6%9C%E0%B7%90%E0%B6%B1%20%E0%B7%80%E0%B7%92%E0%B7%83%E0%B7%8A%E0%B6%AD%E0%B6%BB%20%E0%B6%AF%E0%B7%90%E0%B6%B1%E0%B6%9C%E0%B6%B1%E0%B7%8A%E0%B6%B1%20%E0%B6%95%E0%B6%B1%E0%B7%99." target="_blank" rel="noopener">WhatsApp</a>
         <a class="hide-sm" href="https://www.tiktok.com/@webhadamu" target="_blank" rel="noopener">TikTok</a>
@@ -134,6 +150,7 @@ footer { padding-block: 0 30px; color: var(--muted); font-size: 13px; display: f
       <div class="cta-row">
         <a class="btn light" href="https://wa.me/94784190850?text=%E0%B6%86%E0%B6%BA%E0%B7%94%E0%B6%B6%E0%B7%9D%E0%B7%80%E0%B6%B1%E0%B7%8A%20Web%20Hadamu%21%20%E0%B6%B8%E0%B6%A7%20website%20%E0%B6%91%E0%B6%9A%E0%B6%9A%E0%B7%8A%20%E0%B6%9C%E0%B7%90%E0%B6%B1%20%E0%B7%80%E0%B7%92%E0%B7%83%E0%B7%8A%E0%B6%AD%E0%B6%BB%20%E0%B6%AF%E0%B7%90%E0%B6%B1%E0%B6%9C%E0%B6%B1%E0%B7%8A%E0%B6%B1%20%E0%B6%95%E0%B6%B1%E0%B7%99." target="_blank" rel="noopener">💬 WhatsApp කරන්න</a>
         <a class="btn ghost" href="#videos">Videos බලන්න</a>
+        <a class="btn ghost" href="#posts">Posts බලන්න</a>
       </div>
     </section>
   </div>
@@ -158,6 +175,22 @@ footer { padding-block: 0 30px; color: var(--muted); font-size: 13px; display: f
     <div class="chips" id="chips" role="group" aria-label="Project"></div>
     <div class="grid" id="grid"></div>
     <div class="empty" id="empty" hidden>ඔය වචනයට ගැළපෙන video එකක් නෑ. වෙන වචනයක් try කරන්න.</div>
+  </section>
+
+  <section class="lib" id="posts" aria-labelledby="p-title">
+    <div class="lib-head">
+      <h2 id="p-title">Posts</h2>
+      <small id="pcount" aria-live="polite"></small>
+    </div>
+    <div class="tools">
+      <label class="search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="m20 20-3.5-3.5"></path></svg>
+        <input id="pq" type="search" placeholder="හොයන්න… website, chatbot, tips" aria-label="Search posts">
+      </label>
+    </div>
+    <div class="chips" id="pchips" role="group" aria-label="Topic"></div>
+    <div class="pgrid" id="pgrid"></div>
+    <div class="empty" id="pempty" hidden>ඔය වචනයට ගැළපෙන post එකක් නෑ.</div>
   </section>
 
   <section class="contact" id="contact" aria-labelledby="c-title">
@@ -188,6 +221,8 @@ footer { padding-block: 0 30px; color: var(--muted); font-size: 13px; display: f
   const MONTHS = ['ජන', 'පෙබ', 'මාර්', 'අප්‍රේ', 'මැයි', 'ජූනි', 'ජූලි', 'අගෝ', 'සැප්', 'ඔක්', 'නොවැ', 'දෙසැ'];
   const PLAT = { tiktok: ['TikTok', 'https://www.tiktok.com/@webhadamu'], youtube: ['YouTube', 'https://www.youtube.com/@WebHadamu'], facebook: ['Facebook', 'https://www.facebook.com/share/1A2V7AwAbK/'] };
   const fmt = (iso) => { const [y, m, d] = iso.split('-').map(Number); return `${y} ${MONTHS[m - 1]} ${d}`; };
+  const tfmt = (t) => { if (!t) return ''; const [h, m] = t.split(':').map(Number); return `${h % 12 || 12}:${String(m).padStart(2, '0')} ${h < 12 ? 'AM' : 'PM'}`; };
+  const when = (p) => p.time ? `${fmt(p.date)}, ${tfmt(p.time)}` : fmt(p.date);
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   let all = [], project = 'all';
 
@@ -196,7 +231,7 @@ footer { padding-block: 0 30px; color: var(--muted); font-size: 13px; display: f
   function card(v) {
     const plats = Object.entries(v.posted || {}).map(([k, p]) => {
       const [name, profile] = PLAT[k] || [k, null]; const url = p.url || profile;
-      const label = `${name} · ${fmt(p.date)}`;
+      const label = `${name} · ${when(p)}`;
       return url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>` : `<span>${esc(label)}</span>`;
     }).join('');
     const mins = `${Math.floor(v.seconds / 60)}:${String(v.seconds % 60).padStart(2, '0')}`;
@@ -250,6 +285,55 @@ footer { padding-block: 0 30px; color: var(--muted); font-size: 13px; display: f
     catch { const r = document.createRange(); r.selectNodeContents($('#mail')); const s = getSelection(); s.removeAllRanges(); s.addRange(r); }
   });
   $('#yr').textContent = new Date().getFullYear();
+
+  // posts
+  let posts = [], topic = 'all';
+  const phay = (p) => [p.title, p.caption, p.topic, p.kind, p.date, fmt(p.date), ...Object.keys(p.posted || {})].join(' ').toLowerCase();
+  function pcard(p) {
+    const plats = Object.entries(p.posted || {}).map(([k, x]) => {
+      const [name, profile] = PLAT[k] || [k, null]; const url = x.url || profile;
+      const label = `${name} · ${when(x)}`;
+      return url ? `<a href="${esc(url)}" target="_blank" rel="noopener">${esc(label)}</a>` : `<span>${esc(label)}</span>`;
+    }).join('');
+    const imgs = p.images || []; const many = imgs.length > 1;
+    return `<article class="card" id="p-${esc(p.id)}">
+      <div class="pmedia">
+        <div class="slides" tabindex="0" aria-label="${esc(p.title)} photos">${imgs.map((src, i) => `<img src="${esc(src)}" alt="${esc(p.title)} — ${i + 1}" loading="lazy">`).join('')}</div>
+        ${many ? `<span class="cnt">1/${imgs.length}</span><button class="nav p" type="button" aria-label="Previous photo">‹</button><button class="nav n" type="button" aria-label="Next photo">›</button>` : ''}
+      </div>
+      <div class="body">
+        <div class="meta"><span class="proj">${esc(p.topic)}</span><span>·</span><span>${esc(p.kind)}${many ? ` · photos ${imgs.length}` : ''}</span></div>
+        <h3>${esc(p.title)}</h3>
+        <p class="cap clamp">${esc(p.caption)}</p>
+        <button class="more" type="button">තව බලන්න</button>
+        <div class="plat">${plats}</div>
+      </div>
+    </article>`;
+  }
+  function prender() {
+    const words = $('#pq').value.trim().toLowerCase().split(/\s+/).filter(Boolean);
+    const list = posts.filter((p) => (topic === 'all' || p.topic === topic) && words.every((w) => p._h.includes(w))).sort((a, b) => b.date.localeCompare(a.date));
+    $('#pgrid').innerHTML = list.map(pcard).join('');
+    $('#pempty').hidden = list.length > 0;
+    $('#pcount').textContent = `Posts ${list.length}${list.length !== posts.length ? ` / ${posts.length}` : ''}`;
+  }
+  function pchips() {
+    const ts = [...new Set(posts.map((p) => p.topic))].sort();
+    $('#pchips').innerHTML = ['all', ...ts].map((t) => `<button class="chip" type="button" data-t="${esc(t)}" aria-pressed="${t === topic}">${t === 'all' ? 'ඔක්කොම' : esc(t)}</button>`).join('');
+  }
+  $('#pchips').addEventListener('click', (e) => { const b = e.target.closest('.chip'); if (!b) return; topic = b.dataset.t; pchips(); prender(); });
+  $('#pq').addEventListener('input', prender);
+  const go = (s, d) => s.scrollBy({ left: d * s.clientWidth, behavior: 'smooth' });
+  $('#pgrid').addEventListener('click', (e) => {
+    const n = e.target.closest('.nav'); if (n) { go(n.parentElement.querySelector('.slides'), n.classList.contains('n') ? 1 : -1); return; }
+    const m = e.target.closest('.more'); if (m) { const c = m.previousElementSibling; const open = c.classList.toggle('clamp'); m.textContent = open ? 'තව බලන්න' : 'අඩුවෙන් බලන්න'; }
+  });
+  $('#pgrid').addEventListener('keydown', (e) => { const s = e.target.closest('.slides'); if (!s) return; if (e.key === 'ArrowRight') go(s, 1); if (e.key === 'ArrowLeft') go(s, -1); });
+  $('#pgrid').addEventListener('scroll', (e) => { const s = e.target; if (!s.classList || !s.classList.contains('slides')) return; const c = s.parentElement.querySelector('.cnt'); if (c) c.textContent = `${Math.round(s.scrollLeft / s.clientWidth) + 1}/${s.children.length}`; }, true);
+  fetch('posts.json', { cache: 'no-cache' }).then((r) => r.json()).then((data) => {
+    posts = data.map((p) => ({ ...p, _h: phay(p) })); pchips(); prender();
+    if (location.hash.startsWith('#p-')) document.querySelector(location.hash)?.scrollIntoView({ block: 'center' });
+  }).catch(() => { $('#pempty').hidden = false; $('#pempty').textContent = 'Posts load කරන්න බැරි වුණා. පිටුව refresh කරන්න.'; });
 
   fetch('videos.json', { cache: 'no-cache' }).then((r) => r.json()).then((data) => {
     all = data.map((v) => ({ ...v, _h: hay(v) }));

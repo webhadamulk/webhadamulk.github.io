@@ -121,15 +121,18 @@
     "posted": {
       "facebook": {
         "date": "2026-12-01",
-        "url": "https://www.facebook.com/share/r/1EbndhMbpC/"
+        "url": "https://www.facebook.com/share/r/1EbndhMbpC/",
+        "time": "20:34"
       },
       "youtube": {
         "date": "2026-12-01",
-        "url": "https://youtube.com/shorts/TAc8FRv7ybw"
+        "url": "https://youtube.com/shorts/TAc8FRv7ybw",
+        "time": "20:47"
       },
       "tiktok": {
         "date": "2026-12-01",
-        "url": "https://vt.tiktok.com/ZSsH3gNuc/"
+        "url": "https://vt.tiktok.com/ZSsH3gNuc/",
+        "time": "20:48"
       }
     }
   }
