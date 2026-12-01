@@ -1,0 +1,284 @@
+<!doctype html>
+<html lang="si">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Web Hadamu · Share</title>
+<meta name="theme-color" content="#3b30c9">
+<link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-512.png">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&family=Noto+Sans+Sinhala:wght@400;600;700;800&display=swap">
+<style>
+/* Layout: phone-first posting queue — "next up" band with countdown, then one card per scheduled post with share buttons per platform. */
+:root { --brand: #4338ca; --deep: #1e1b6b; --violet: #7c3aed; --teal: #0f766e; --ok: #15803d; --warn: #b45309; --bg: #f6f5fb; --surface: #fff; --ink: #17153b; --muted: #5d5a7a; --line: #e4e1f1; --chip: #eeecfa; --sans: "Inter", "Noto Sans Sinhala", system-ui, sans-serif }
+@media (prefers-color-scheme: dark) { :root { --bg: #0f0e24; --surface: #18163a; --ink: #eeedfb; --muted: #a9a6c9; --line: #2b2858; --chip: #232051; --ok: #4ade80; --teal: #5eead4; color-scheme: dark } }
+* { box-sizing: border-box; min-width: 0 }
+body { margin: 0; font-family: var(--sans); background: var(--bg); color: var(--ink); font-size: 16px; line-height: 1.5 }
+.wrap { max-width: 760px; margin: 0 auto; padding: 0 max(16px, env(safe-area-inset-left)) }
+.band { color: #fff; background: linear-gradient(140deg, var(--violet), var(--brand) 55%, var(--deep)); padding: 18px 0 22px }
+.top { display: flex; align-items: center; gap: 10px; flex-wrap: wrap }
+.top img { width: 32px; height: 32px }
+.top b { font-size: 18px }
+.top a { margin-left: auto; color: #e0e7ff; font-size: 14px; font-weight: 600 }
+.next { margin-top: 16px; background: rgba(255,255,255,.12); border: 1px solid rgba(255,255,255,.22); border-radius: 16px; padding: 14px 16px }
+.next small { color: #c7c6f5; font-size: 13px }
+.next h1 { margin: 2px 0 4px; font-size: clamp(22px, 5vw, 30px); line-height: 1.2 }
+.next .cd { font-size: 15px; color: #a7f3d0; font-weight: 700; font-variant-numeric: tabular-nums }
+.rem { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 12px }
+button, input { font: inherit }
+.btn { min-height: 44px; padding: 0 14px; border-radius: 12px; border: 1px solid var(--line); background: var(--surface); color: var(--ink); font-weight: 700; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px }
+.band .btn { background: rgba(255,255,255,.95); color: var(--deep); border: 0 }
+.btn:focus-visible { outline: 3px solid #5eead4; outline-offset: 2px }
+.status { margin: 14px 0 0; font-size: 13px; color: var(--muted) }
+.status.err { color: #dc2626 } .status.ok { color: var(--ok) }
+.auth { margin-top: 14px; background: var(--surface); border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px; font-size: 14px; display: grid; gap: 8px }
+.auth input { min-height: 44px; border: 1px solid var(--line); border-radius: 10px; padding: 0 10px; background: var(--bg); color: var(--ink); font-size: 16px; width: 100% }
+h2 { font-size: 18px; margin: 26px 0 10px }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 18px; overflow: hidden; margin-bottom: 16px }
+.card.due { border: 2px solid var(--warn) }
+.card.today { border: 2px solid var(--brand) }
+.head { display: grid; grid-template-columns: 4.6em minmax(0, 1fr); gap: 12px; padding: 14px 14px 10px; align-items: start }
+.date { text-align: center; background: var(--chip); border-radius: 12px; padding: 6px 4px }
+.date b { display: block; font-size: 26px; line-height: 1 }
+.date span { font-size: 12px; color: var(--muted) }
+.when { font-size: 14px; font-weight: 700; color: var(--brand) }
+@media (prefers-color-scheme: dark) { .when { color: #a5b4fc } }
+.card h3 { margin: 2px 0; font-size: 17px; line-height: 1.3 }
+.kind { font-size: 13px; color: var(--muted) }
+.strip { display: flex; gap: 6px; overflow-x: auto; padding: 0 14px 10px; scroll-snap-type: x mandatory }
+.strip img, .strip video { height: 150px; width: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 10px; flex: none; scroll-snap-align: start; background: #1e1b6b }
+.strip video { aspect-ratio: 9 / 16 }
+details { padding: 0 14px 10px; font-size: 14px }
+summary { cursor: pointer; font-weight: 700; color: var(--muted); min-height: 32px }
+pre { white-space: pre-wrap; font: inherit; font-size: 14px; background: var(--bg); border-radius: 10px; padding: 10px; margin: 6px 0 0; overflow-wrap: anywhere }
+.note { font-size: 13px; color: var(--warn); padding: 0 14px 8px }
+.plats { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 160px), 1fr)); gap: 8px; padding: 4px 14px 14px }
+.pl { display: grid; gap: 4px }
+.share { width: 100%; justify-content: center; color: #fff; border: 0 }
+.share.facebook { background: #1877f2 } .share.tiktok { background: #111 } .share.youtube { background: #e11d1d } .share.story { background: linear-gradient(90deg, #f58529, #dd2a7b) }
+.done { min-height: 44px; border-radius: 12px; background: color-mix(in srgb, var(--ok) 14%, transparent); color: var(--ok); font-weight: 700; font-size: 14px; display: flex; align-items: center; justify-content: center; text-align: center; padding: 4px 8px }
+.again { font-size: 12px; color: var(--muted); background: none; border: 0; text-decoration: underline; cursor: pointer; min-height: 28px }
+.link { display: flex; gap: 6px }
+.link input { flex: 1; min-height: 36px; border: 1px solid var(--line); border-radius: 8px; padding: 0 8px; font-size: 14px; background: var(--bg); color: var(--ink) }
+.link button { min-height: 36px; font-size: 13px; padding: 0 10px }
+.link a { font-size: 13px; font-weight: 700; color: var(--brand); overflow-wrap: anywhere }
+.toast { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); background: var(--deep); color: #fff; padding: 12px 16px; border-radius: 12px; font-size: 14px; max-width: min(92vw, 520px); box-shadow: 0 10px 30px rgba(0,0,0,.3); z-index: 9 }
+.empty { color: var(--muted); padding: 20px 0 }
+footer { color: var(--muted); font-size: 13px; padding: 10px 0 40px }
+</style>
+</head>
+<body>
+<div class="band"><div class="wrap">
+  <div class="top"><img src="assets/mark.svg" alt=""><b>Web Hadamu · Share</b><a href="./">Website ↗</a></div>
+  <div class="next" id="next"><small>ඊළඟට</small><h1>Loading…</h1></div>
+  <div class="rem">
+    <button class="btn" id="cal" type="button">📅 Phone calendar reminders</button>
+    <button class="btn" id="notif" type="button">🔔 Page notifications</button>
+  </div>
+</div></div>
+
+<main class="wrap">
+  <p class="status" id="status"></p>
+  <div class="auth" id="auth" hidden>
+    <span>Share කළ ඒවා <b>හැම phone / computer එකකම</b> පේන්න save වෙන්න GitHub token එක දාන්න (admin page එකේ දාන token එකමයි). නැත්නම් මේ phone එකේ විතරයි save වෙන්නේ.</span>
+    <input id="token" type="password" placeholder="github_pat_…" autocomplete="off">
+    <button class="btn" id="saveTok" type="button">Save token</button>
+  </div>
+  <h2>දාන්න තියෙන ඒවා</h2>
+  <div id="up"></div>
+  <h2>Share කරලා ඉවරයි</h2>
+  <div id="past"></div>
+  <footer>Share button එක ඔබපු ගමන් caption එක copy වෙනවා. App එකේ caption box එකේ <b>Paste</b> කරන්න.</footer>
+</main>
+<div class="toast" id="toast" hidden></div>
+
+<script>
+{
+const $ = (s) => document.querySelector(s);
+const OWNER = 'webhadamulk', REPO = 'webhadamulk.github.io', BRANCH = 'main', API = `https://api.github.com/repos/${OWNER}/${REPO}`, FILE = 'schedule.json';
+const P = { facebook: ['Facebook', 'https://www.facebook.com/'], tiktok: ['TikTok', 'https://www.tiktok.com/upload'], youtube: ['YouTube', 'https://studio.youtube.com/'], story: ['Story', 'https://www.facebook.com/'] };
+const DAYS = ['ඉරිදා', 'සඳුදා', 'අඟහරුවාදා', 'බදාදා', 'බ්‍රහස්පතින්දා', 'සිකුරාදා', 'සෙනසුරාදා'];
+const MON = ['ජන', 'පෙබ', 'මාර්', 'අප්‍රේ', 'මැයි', 'ජූනි', 'ජූලි', 'අගෝ', 'සැප්', 'ඔක්', 'නොවැ', 'දෙසැ'];
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const safe = (u) => /^https:\/\//.test(u || '') ? u : '';
+const store = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch {} } };
+const at = (s) => { const [y, m, d] = s.date.split('-').map(Number); const [h, mi] = (s.time || '19:00').split(':').map(Number); return new Date(y, m - 1, d, h, mi); };
+const t12 = (d) => `${d.getHours() % 12 || 12}:${String(d.getMinutes()).padStart(2, '0')} ${d.getHours() < 12 ? 'AM' : 'PM'}`;
+const stamp = (iso) => { const d = new Date(iso); return `${MON[d.getMonth()]} ${d.getDate()}, ${t12(d)}`; };
+let token = store.get('wh_token'), items = [], sha = null;
+const files = new Map();
+let tt = null;
+const toast = (m) => { const t = $('#toast'); t.textContent = m; t.hidden = false; clearTimeout(tt); tt = setTimeout(() => t.hidden = true, 4500); };
+const status = (m, c) => { const s = $('#status'); s.textContent = m; s.className = 'status ' + (c || ''); };
+const local = () => { try { return JSON.parse(store.get('wh_shared') || '{}'); } catch { return {}; } };
+const allDone = (s) => s.platforms.every((p) => s.shared?.[p]);
+
+async function gh(path, opts = {}) {
+  const r = await fetch(API + path, { ...opts, headers: { Authorization: `Bearer ${token}`, Accept: 'application/vnd.github+json', 'X-GitHub-Api-Version': '2022-11-28', ...(opts.headers || {}) } });
+  if (!r.ok) { const e = new Error(r.status === 401 ? 'Token එක වැරදියි හරි expire වෙලා' : 'GitHub ' + r.status); e.code = r.status; throw e; }
+  return r.json();
+}
+const dec = (b64) => new TextDecoder().decode(Uint8Array.from(atob(b64.replace(/\n/g, '')), (c) => c.charCodeAt(0)));
+const enc = (str) => { const b = new TextEncoder().encode(str); let s = ''; for (let i = 0; i < b.length; i += 0x8000) s += String.fromCharCode(...b.subarray(i, i + 0x8000)); return btoa(s); };
+
+async function load() {
+  try {
+    if (token) { const j = await gh(`/contents/${FILE}?ref=${BRANCH}&t=${Date.now()}`); sha = j.sha; items = JSON.parse(dec(j.content)); status('Sync on ✓ — share කරන ඒවා හැම device එකකම පේනවා', 'ok'); }
+    else { items = await (await fetch(FILE + '?t=' + Date.now())).json(); $('#auth').hidden = false; status('මේ phone එකේ විතරයි save වෙන්නේ (token නෑ)'); }
+  } catch (e) {
+    try { items = await (await fetch(FILE + '?t=' + Date.now())).json(); } catch { items = []; }
+    status('Sync වෙන්න බැරි වුණා: ' + e.message + '. මේ phone එකේ විතරයි save වෙන්නේ.', 'err'); $('#auth').hidden = false;
+  }
+  const L = local();
+  for (const s of items) { s.shared = { ...(s.shared || {}), ...(L[s.id]?.shared || {}) }; s.links = { ...(s.links || {}), ...(L[s.id]?.links || {}) }; }
+  render(); prefetchSoon();
+}
+
+async function save(s) {
+  const L = local(); L[s.id] = { shared: s.shared, links: s.links }; store.set('wh_shared', JSON.stringify(L));
+  if (!token) return;
+  for (let tries = 0; tries < 2; tries++) {
+    try {
+      const cur = await gh(`/contents/${FILE}?ref=${BRANCH}&t=${Date.now()}`);
+      const arr = JSON.parse(dec(cur.content));
+      const x = arr.find((i) => i.id === s.id); if (!x) return;
+      x.shared = { ...(x.shared || {}), ...s.shared }; x.links = { ...(x.links || {}), ...s.links };
+      for (const k of Object.keys(x.shared)) if (!s.shared[k]) delete x.shared[k];
+      const r = await gh(`/contents/${FILE}`, { method: 'PUT', body: JSON.stringify({ message: `Share: ${s.id}`, content: enc(JSON.stringify(arr, null, 2) + '\n'), sha: cur.content ? cur.sha : undefined, branch: BRANCH }) });
+      sha = r.content.sha; status('Saved ✓ ' + t12(new Date()), 'ok'); return;
+    } catch (e) { if (e.code !== 409 || tries) { status('Save වුණේ මේ phone එකේ විතරයි: ' + e.message, 'err'); return; } }
+  }
+}
+
+async function getFiles(s) {
+  const out = [];
+  for (const u of s.media || []) {
+    if (!files.has(u)) {
+      const b = await (await fetch(u)).blob();
+      const name = u.split('/').pop();
+      files.set(u, new File([b], name, { type: b.type || (name.endsWith('.mp4') ? 'video/mp4' : 'image/jpeg') }));
+    }
+    out.push(files.get(u));
+  }
+  return out;
+}
+const ready = (s) => (s.media || []).every((u) => files.has(u));
+function prefetchSoon() {
+  const soon = Date.now() + 36 * 3600e3;
+  items.filter((s) => !allDone(s) && at(s).getTime() < soon).forEach((s) => getFiles(s).then(render).catch(() => {}));
+}
+const textFor = (s, p) => p === 'youtube' && s.ytTitle ? `${s.ytTitle}\n\n${s.caption}` : s.caption;
+
+async function share(id, p) {
+  const s = items.find((i) => i.id === id); if (!s) return;
+  const text = textFor(s, p);
+  try { await navigator.clipboard.writeText(text); } catch {}
+  if (!ready(s)) { toast('Video / photos ලෑස්ති වෙනවා… තත්පරයකින් ආයෙ ඔබන්න.'); getFiles(s).then(() => { render(); toast('ලෑස්තියි ✓ දැන් Share ඔබන්න.'); }).catch(() => toast('Files load වුණේ නෑ. Internet එක බලන්න.')); return; }
+  const fl = (s.media || []).map((u) => files.get(u));
+  if (navigator.canShare && navigator.canShare({ files: fl })) {
+    try {
+      await navigator.share({ files: fl, text, title: s.ytTitle || s.title });
+      mark(s, p);
+      toast(`${P[p][0]} ✓ Caption එක copy වෙලා තියෙනවා. App එකේ caption box එකේ Paste කරන්න.`);
+    } catch (e) { if (e.name !== 'AbortError') toast('Share වුණේ නෑ: ' + e.message); }
+  } else {
+    fl.forEach((f) => { const a = document.createElement('a'); a.href = URL.createObjectURL(f); a.download = f.name; document.body.appendChild(a); a.click(); a.remove(); });
+    window.open(P[p][1], '_blank', 'noopener');
+    toast('මේ device එකෙන් කෙලින්ම share කරන්න බෑ. Files download වුණා, caption එක copy වුණා. Upload කරලා ඉවර වුණාම "දැම්මා" ඔබන්න.');
+    s._manual = p; render();
+  }
+}
+function mark(s, p) { s.shared = { ...(s.shared || {}), [p]: { at: new Date().toISOString() } }; delete s._manual; render(); save(s); }
+
+function platCell(s, p) {
+  const sh = s.shared?.[p]; const name = P[p][0];
+  if (sh) {
+    const link = s.links?.[p];
+    return `<div class="pl"><div class="done">✓ ${esc(name)} · ${esc(stamp(sh.at))}</div>
+      ${p !== 'story' ? (safe(link) ? `<div class="link"><a href="${esc(link)}" target="_blank" rel="noopener">Post link ↗</a></div>` : `<div class="link"><input placeholder="Post link එක paste කරන්න" data-lid="${esc(s.id)}" data-p="${p}" inputmode="url"><button class="btn" data-savelink="${esc(s.id)}" data-p="${p}" type="button">Save</button></div>`) : ''}
+      <button class="again" type="button" data-again="${esc(s.id)}" data-p="${p}">වැරදීමක්ද? Undo</button></div>`;
+  }
+  const label = ready(s) ? `Share → ${name}` : `${name} · ලෑස්ති වෙනවා…`;
+  return `<div class="pl"><button class="btn share ${p}" type="button" data-share="${esc(s.id)}" data-p="${p}">${esc(label)}</button>${s._manual === p ? `<button class="btn" type="button" data-manual="${esc(s.id)}" data-p="${p}">✓ ${esc(name)} එකට දැම්මා</button>` : ''}</div>`;
+}
+
+function card(s) {
+  const d = at(s), now = new Date(), done = allDone(s);
+  const today = d.toDateString() === now.toDateString(), due = !done && d < now;
+  const media = (s.media || []).map((u) => u.endsWith('.mp4') ? `<video src="${esc(u)}#t=2" preload="metadata" muted playsinline controls></video>` : `<img src="${esc(u)}" alt="" loading="lazy">`).join('');
+  return `<article class="card ${due ? 'due' : today && !done ? 'today' : ''}">
+    <div class="head"><div class="date"><b>${d.getDate()}</b><span>${MON[d.getMonth()]}</span></div>
+      <div><div class="when">${esc(DAYS[d.getDay()])} · ${t12(d)}${due ? ' · ⚠️ පරක්කුයි' : today && !done ? ' · අද' : ''}</div><h3>${esc(s.title)}</h3><div class="kind">${esc(s.kind)} · ${s.platforms.map((p) => P[p][0]).join(' + ')}</div></div></div>
+    <div class="strip">${media}</div>
+    ${s.note ? `<div class="note">${esc(s.note)}</div>` : ''}
+    <details><summary>Caption${s.ytTitle ? ' + YouTube title' : ''}</summary>${s.ytTitle ? `<pre>${esc(s.ytTitle)}</pre>` : ''}<pre>${esc(s.caption)}</pre></details>
+    <div class="plats">${s.platforms.map((p) => platCell(s, p)).join('')}</div>
+  </article>`;
+}
+
+function render() {
+  const sorted = [...items].sort((a, b) => at(a) - at(b));
+  const up = sorted.filter((s) => !allDone(s)), past = sorted.filter(allDone).reverse();
+  $('#up').innerHTML = up.map(card).join('') || '<p class="empty">දැනට දාන්න කිසිම දෙයක් නෑ 🎉</p>';
+  $('#past').innerHTML = past.map(card).join('') || '<p class="empty">තාම කිසිම දෙයක් නෑ.</p>';
+  tick();
+}
+
+function tick() {
+  const n = [...items].filter((s) => !allDone(s)).sort((a, b) => at(a) - at(b))[0];
+  if (!n) { $('#next').innerHTML = '<small>ඊළඟට</small><h1>ඔක්කොම share කරලා ඉවරයි 🎉</h1>'; return; }
+  const d = at(n), ms = d - new Date();
+  const left = ms <= 0 ? 'දැන් දාන්න වෙලාව! ⏰' : (() => { const h = Math.floor(ms / 3600e3), m = Math.floor(ms % 3600e3 / 60e3); return h >= 24 ? `තව දවස් ${Math.floor(h / 24)}යි පැය ${h % 24}යි` : `තව පැය ${h}යි විනාඩි ${m}යි`; })();
+  const todo = n.platforms.filter((p) => !n.shared?.[p]).map((p) => P[p][0]).join(', ');
+  $('#next').innerHTML = `<small>ඊළඟට · ${esc(DAYS[d.getDay()])} ${MON[d.getMonth()]} ${d.getDate()}, ${t12(d)}</small><h1>${esc(n.title)}</h1><div class="cd">${esc(left)}</div><small>ඉතුරු: ${esc(todo)}</small>`;
+  const key = 'wh_notified_' + n.id;
+  if (ms <= 5 * 60e3 && ms > -3 * 3600e3 && !store.get(key)) {
+    store.set(key, '1');
+    try { if ('Notification' in window && Notification.permission === 'granted') new Notification('⏰ දාන්න වෙලාව: ' + n.title, { body: `${todo} — Share page එක open කරලා Share ඔබන්න`, icon: 'assets/icon-512.png' }); } catch {}
+    try { navigator.vibrate?.([300, 150, 300]); } catch {}
+    toast('⏰ දාන්න වෙලාව: ' + n.title);
+  }
+}
+
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.share) share(b.dataset.share, b.dataset.p);
+  else if (b.dataset.manual) { const s = items.find((i) => i.id === b.dataset.manual); if (s) { mark(s, b.dataset.p); toast(`${P[b.dataset.p][0]} ✓ save කළා`); } }
+  else if (b.dataset.again) {
+    if (b.dataset.sure !== '1') { b.dataset.sure = '1'; b.textContent = 'ඇත්තටම share කළේ නැද්ද? ආයෙ ඔබන්න'; setTimeout(() => { b.dataset.sure = ''; b.textContent = 'වැරදීමක්ද? Undo'; }, 4000); return; }
+    const s = items.find((i) => i.id === b.dataset.again); if (!s) return; const sh = { ...s.shared }; delete sh[b.dataset.p]; s.shared = sh; render(); save(s);
+  } else if (b.dataset.savelink) {
+    const s = items.find((i) => i.id === b.dataset.savelink); const inp = b.parentElement.querySelector('input'); const v = inp.value.trim();
+    if (!safe(v)) { toast('https:// වලින් පටන් ගන්න link එකක් paste කරන්න'); return; }
+    s.links = { ...(s.links || {}), [b.dataset.p]: v }; render(); save(s); toast('Link එක save කළා ✓');
+  }
+});
+
+$('#saveTok').addEventListener('click', () => { const v = $('#token').value.trim(); if (!v) return; token = v; store.set('wh_token', v); $('#token').value = ''; $('#auth').hidden = true; load(); });
+
+$('#notif').addEventListener('click', async () => {
+  if (!('Notification' in window)) { toast('මේ browser එකේ notifications නෑ. Calendar reminders පාවිච්චි කරන්න.'); return; }
+  const r = await Notification.requestPermission();
+  toast(r === 'granted' ? 'හරි ✓ මේ page එක open කරලා තියෙද්දී වෙලාවට notification එකක් එනවා. Phone එක lock කළත් එන්න නම් Calendar reminders දාන්න.' : 'Notifications block කරලා. Calendar reminders පාවිච්චි කරන්න.');
+});
+
+$('#cal').addEventListener('click', () => {
+  const pad = (n) => String(n).padStart(2, '0');
+  const f = (d) => `${d.getUTCFullYear()}${pad(d.getUTCMonth() + 1)}${pad(d.getUTCDate())}T${pad(d.getUTCHours())}${pad(d.getUTCMinutes())}00Z`;
+  const url = location.href.split('#')[0];
+  const ev = items.filter((s) => !allDone(s) && at(s) > new Date()).map((s) => { const d = at(s), e2 = new Date(d.getTime() + 30 * 60e3);
+    return ['BEGIN:VEVENT', `UID:${s.id}@webhadamulk.github.io`, `DTSTAMP:${f(new Date())}`, `DTSTART:${f(d)}`, `DTEND:${f(e2)}`, `SUMMARY:📲 දාන්න: ${s.title}`.replace(/[,;]/g, '\\$&'), `DESCRIPTION:${s.platforms.map((p) => P[p][0]).join(' + ')} — Share page: ${url}`.replace(/[,;]/g, '\\$&'), `URL:${url}`, 'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:දාන්න වෙලාව', 'TRIGGER:-PT5M', 'END:VALARM', 'END:VEVENT'].join('\r\n'); });
+  if (!ev.length) { toast('Reminders දාන්න ඉස්සරහට තියෙන posts නෑ.'); return; }
+  const ics = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//Web Hadamu//Share//SI', ...ev, 'END:VCALENDAR'].join('\r\n');
+  const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([ics], { type: 'text/calendar' })); a.download = 'web-hadamu-reminders.ics'; document.body.appendChild(a); a.click(); a.remove();
+  toast(`Reminders ${ev.length}ක් download වුණා. File එක open කරලා Calendar එකට Add කරන්න — හැම post එකකටම විනාඩි 5කට කලින් alarm එකක් එනවා.`);
+});
+
+setInterval(tick, 30e3);
+document.addEventListener('visibilitychange', () => { if (!document.hidden) tick(); });
+load();
+}
+</script>
+</body>
+</html>
