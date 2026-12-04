@@ -135,5 +135,42 @@
         "time": "20:48"
       }
     }
+  },
+  {
+    "id": "pilithuru-2-guest-house",
+    "date": "2026-12-04",
+    "project": "Pilithuru",
+    "series": "Pilithuru · 2/3",
+    "title_si": "Guest house එකට tourist ප්‍රශ්න වලට 24/7 උත්තර",
+    "title_en": "A 24/7 chatbot for a guest house — English, Singlish and Sinhala",
+    "desc": "Tourist කෙනෙක් English වලින්, ලංකාවේ කෙනෙක් Singlish වලින් — එකම chatbot එක දෙගොල්ලොටම උත්තර දෙනවා. එක click එකෙන් මුළු chat එකම සිංහලට.",
+    "tags": [
+      "chatbot",
+      "guest house",
+      "tourism",
+      "English",
+      "Singlish",
+      "පිළිතුරු"
+    ],
+    "video": "videos/pilithuru-2-guest-house.mp4",
+    "poster": "posters/pilithuru-2-guest-house.jpg",
+    "seconds": 38,
+    "posted": {
+      "facebook": {
+        "date": "2026-12-04",
+        "time": "19:48",
+        "url": "https://www.facebook.com/share/r/1Y9MTojoHg/"
+      },
+      "youtube": {
+        "date": "2026-12-04",
+        "time": "19:56",
+        "url": "https://youtube.com/shorts/pCTdlIS0_kQ"
+      },
+      "tiktok": {
+        "date": "2026-12-04",
+        "time": "20:02",
+        "url": "https://vt.tiktok.com/ZSsssccsu/"
+      }
+    }
   }
 ]
