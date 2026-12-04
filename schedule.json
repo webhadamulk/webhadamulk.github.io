@@ -66,10 +66,14 @@
     "shared": {
       "facebook": {
         "at": "2026-12-04T19:48:00+05:30"
+      },
+      "youtube": {
+        "at": "2026-12-04T19:56:00+05:30"
       }
     },
     "links": {
-      "facebook": "https://www.facebook.com/share/r/1Y9MTojoHg/"
+      "facebook": "https://www.facebook.com/share/r/1Y9MTojoHg/",
+      "youtube": "https://youtube.com/shorts/pCTdlIS0_kQ"
     }
   },
   {
