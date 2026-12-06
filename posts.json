@@ -1,5 +1,22 @@
 [
   {
+    "id": "poll-business-need",
+    "date": "2026-12-06",
+    "topic": "Engagement",
+    "kind": "Poll",
+    "title": "ඔබේ business එකට දැන්ම ඕනෙම මොකක්ද?",
+    "caption": "ඔබේ business එකට දැන්ම ඕනෙම මොකක්ද? 🗳️\n1️⃣ Website එකක්  2️⃣ Chatbot එකක්  3️⃣ App එකක්  4️⃣ Social media design\nComment එකේ අංකය ලියන්න 👇\n\n💬 WhatsApp 👉 https://wa.me/94784190850?text=Hi!%20I%20saw%20your%20post\n\n#smallbusiness #srilanka #website #chatbot #lka",
+    "images": [
+      "posts/poll-business-need-1.jpg"
+    ],
+    "posted": {
+      "facebook": {
+        "date": "2026-12-06",
+        "url": "https://web.facebook.com/share/p/1BgHQWnb28/"
+      }
+    }
+  },
+  {
     "id": "whatsapp-features",
     "date": "2026-12-05",
     "topic": "Business tips",

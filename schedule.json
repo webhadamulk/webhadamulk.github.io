@@ -123,8 +123,17 @@
       "queue/w2-poll-1.jpg"
     ],
     "caption": "ඔබේ business එකට දැන්ම ඕනෙම මොකක්ද? 🗳️\n1️⃣ Website එකක්  2️⃣ Chatbot එකක්  3️⃣ App එකක්  4️⃣ Social media design\nComment එකේ අංකය ලියන්න 👇\n\n💬 WhatsApp 👉 https://wa.me/94784190850?text=Hi!%20I%20saw%20your%20post\n\n#smallbusiness #srilanka #website #chatbot #lka",
-    "shared": {},
-    "links": {}
+    "shared": {
+      "facebook": {
+        "at": "2026-12-06T20:40:00+05:30"
+      },
+      "story": {
+        "at": "2026-12-06T20:41:00+05:30"
+      }
+    },
+    "links": {
+      "facebook": "https://web.facebook.com/share/p/1BgHQWnb28/"
+    }
   },
   {
     "id": "pilithuru-3",
