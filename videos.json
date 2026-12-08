@@ -172,5 +172,41 @@
         "url": "https://vt.tiktok.com/ZSsssccsu/"
       }
     }
+  },
+  {
+    "id": "pilithuru-3-make-your-own",
+    "date": "2026-12-08",
+    "project": "Pilithuru",
+    "series": "Pilithuru · 3/3",
+    "title_si": "Coding නැතුව ඔබේම chatbot එක හදාගන්න",
+    "title_en": "Build your own chatbot without coding",
+    "desc": "Business එකේ නම සහ පාට, ප්‍රශ්න සහ උත්තර දාලා, ඒ ගමන්ම test කරලා, website එකට එක line එකකින් දාන්න පුළුවන් chatbot එකක්.",
+    "tags": [
+      "chatbot",
+      "no-code",
+      "salon",
+      "website",
+      "පිළිතුරු"
+    ],
+    "video": "videos/pilithuru-3-make-your-own.mp4",
+    "poster": "posters/pilithuru-3-make-your-own.jpg",
+    "seconds": 35,
+    "posted": {
+      "facebook": {
+        "date": "2026-12-08",
+        "time": "19:45",
+        "url": "https://web.facebook.com/reel/1624382292333644/"
+      },
+      "tiktok": {
+        "date": "2026-12-08",
+        "time": "19:59",
+        "url": "https://vt.tiktok.com/ZSso1LnYx/"
+      },
+      "youtube": {
+        "date": "2026-12-08",
+        "time": "20:01",
+        "url": "https://youtube.com/shorts/0uKEE1d_TSU"
+      }
+    }
   }
 ]
