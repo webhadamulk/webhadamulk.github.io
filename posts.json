@@ -1,5 +1,25 @@
 [
   {
+    "id": "before-after",
+    "date": "2026-12-10",
+    "topic": "Website tips",
+    "kind": "Carousel",
+    "title": "කලින් → දැන්: Facebook page එකේ ඉඳන් website එකට",
+    "caption": "කලින් 😕 → දැන් 😍\nFacebook page එකක් විතරක් තිබ්බ කඩයකට website එකක් හැදුවම වෙනස 👉 Swipe කරලා බලන්න\n\n✅ මිල ගණන් පැහැදිලියි\n✅ Google එකේ පේනවා\n✅ Order කරන්න එක click එකයි\n\nඔබේ කඩේටත් මේ වගේ upgrade එකක් ඕනෙද?\nWhatsApp 📱 078 419 0850\n👉 https://wa.me/94784190850?text=Hi!%20I%20saw%20your%20post\n\n#beforeandafter #website #srilanka #smallbusiness #webdesign #lka",
+    "images": [
+      "posts/before-after-1.jpg",
+      "posts/before-after-2.jpg",
+      "posts/before-after-3.jpg"
+    ],
+    "posted": {
+      "facebook": {
+        "date": "2026-12-10",
+        "time": "19:19",
+        "url": "https://web.facebook.com/share/p/1AA4bRAu6S/"
+      }
+    }
+  },
+  {
     "id": "guess-game",
     "date": "2026-12-09",
     "topic": "Engagement",
