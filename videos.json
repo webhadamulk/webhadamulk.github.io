@@ -208,5 +208,41 @@
         "url": "https://youtube.com/shorts/0uKEE1d_TSU"
       }
     }
+  },
+  {
+    "id": "website-timelapse",
+    "date": "2026-12-11",
+    "project": "Websites",
+    "series": "Timelapse",
+    "title_si": "තත්පර 30න් website එකක්",
+    "title_en": "A cake shop website built in 30 seconds (timelapse)",
+    "desc": "හිස් page එකක ඉඳන් නම, menu, මිල ගණන්, WhatsApp order button සහ location එක්ක සම්පූර්ණ website එකක් හැදෙන හැටි.",
+    "tags": [
+      "website",
+      "timelapse",
+      "cake shop",
+      "webdesign",
+      "වෙබ් අඩවි"
+    ],
+    "video": "videos/website-timelapse.mp4",
+    "poster": "posters/website-timelapse.jpg",
+    "seconds": 23,
+    "posted": {
+      "facebook": {
+        "date": "2026-12-11",
+        "time": "20:06",
+        "url": "https://www.facebook.com/share/r/1EAJnTksFv/"
+      },
+      "youtube": {
+        "date": "2026-12-11",
+        "time": "20:39",
+        "url": "https://youtube.com/shorts/ggrW1ORFGaQ"
+      },
+      "tiktok": {
+        "date": "2026-12-11",
+        "time": "21:03",
+        "url": "https://vt.tiktok.com/ZSG2ctyxc/"
+      }
+    }
   }
 ]
