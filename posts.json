@@ -1,5 +1,26 @@
 [
   {
+    "id": "myth-vs-fact",
+    "date": "2026-12-14",
+    "topic": "Website tips",
+    "kind": "Carousel",
+    "title": "Website ගැන ඔයා අහලා තියෙන බොරු 3ක්",
+    "caption": "Website ගැන ඔයා අහලා තියෙන බොරු 3ක් 🤫\n\n❌ \"මාස ගාණක් යනවා\" → ✅ දවස් කීපයකින් ලෑස්ති කරන්න පුළුවන්\n❌ \"Facebook page එක ඇති\" → ✅ Google එකේ හොයන අයට page එක පේන්නේ නෑ\n❌ \"Maintain කරන්න අමාරුයි\" → ✅ මිලක් වෙනස් කරන්න තත්පර කීපයයි\n\n👉 Swipe කරලා බලන්න · ඔයා අහපු තව බොරුවක් තියෙනවද? Comment කරන්න 👇\nWhatsApp 💬 074 286 9436 · Call 📞 078 419 0850\n👉 https://wa.me/94742869436?text=Hi!%20I%20saw%20your%20post\n\n#mythvsfact #website #srilanka #smallbusiness #lka",
+    "images": [
+      "posts/myth-vs-fact-1.jpg",
+      "posts/myth-vs-fact-2.jpg",
+      "posts/myth-vs-fact-3.jpg",
+      "posts/myth-vs-fact-4.jpg"
+    ],
+    "posted": {
+      "facebook": {
+        "date": "2026-12-14",
+        "time": "20:07",
+        "url": "https://web.facebook.com/share/p/1AimdNYaiq/"
+      }
+    }
+  },
+  {
     "id": "free-tips",
     "date": "2026-12-13",
     "topic": "Engagement",
