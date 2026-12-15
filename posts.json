@@ -1,5 +1,23 @@
 [
   {
+    "id": "online-quiz",
+    "date": "2026-12-15",
+    "topic": "Engagement",
+    "kind": "Quiz",
+    "title": "ඔබේ business එක online ද? (quiz)",
+    "caption": "ඔබේ business එක ඇත්තටම online ද? 🤔 තත්පර 30 quiz එක!\n\n1️⃣ Google එකේ පේනවද?\n2️⃣ මිල ගණන් online බලන්න පුළුවන්ද?\n3️⃣ රෑ message එකකට උත්තරයක් යනවද?\n4️⃣ WhatsApp Business පාවිච්චි කරනවද?\n5️⃣ Customer review තියෙනවද?\n\n\"ඔව්\" ගණන comment කරන්න 👇 (5/5 = 🏆 · 3–4 = 👍 · 0–2 = 🆘)\n0–2 නම් අපි උදව් කරන්නම් 😉\nWhatsApp 💬 074 286 9436 · Call 📞 078 419 0850\n👉 https://wa.me/94742869436?text=Hi!%20I%20saw%20your%20post\n\n#quiz #smallbusiness #srilanka #digitalmarketing #lka",
+    "images": [
+      "posts/online-quiz-1.jpg"
+    ],
+    "posted": {
+      "facebook": {
+        "date": "2026-12-15",
+        "time": "19:28",
+        "url": "https://web.facebook.com/share/p/1A4g6pEpYe/"
+      }
+    }
+  },
+  {
     "id": "myth-vs-fact",
     "date": "2026-12-14",
     "topic": "Website tips",
