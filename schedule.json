@@ -401,10 +401,14 @@
     "shared": {
       "facebook": {
         "at": "2026-12-16T20:26:00+05:30"
+      },
+      "tiktok": {
+        "at": "2026-12-16T22:24:00+05:30"
       }
     },
     "links": {
-      "facebook": "https://www.facebook.com/share/1AJvhfWZqd/"
+      "facebook": "https://www.facebook.com/share/1AJvhfWZqd/",
+      "tiktok": "https://vt.tiktok.com/ZSGm6L12M/"
     },
     "ytTitle": "Customer කෙනෙක් ඔබව හොයාගන්නේ මෙහෙමයි 🔍➡️💬 | Website + WhatsApp order #shorts"
   },
