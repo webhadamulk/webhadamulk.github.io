@@ -244,5 +244,41 @@
         "url": "https://vt.tiktok.com/ZSG2ctyxc/"
       }
     }
+  },
+  {
+    "id": "customer-journey",
+    "date": "2026-12-16",
+    "project": "Websites",
+    "series": "Customer journey",
+    "title_si": "Customer කෙනෙක් ඔබව හොයාගන්නේ මෙහෙමයි",
+    "title_en": "How a customer finds you: search → website → WhatsApp order",
+    "desc": "රෑ 9:30ට cake එකක් හොයන Nimal Google එකෙන් website එක හොයාගෙන, මිල ගණන් බලලා, එක click එකකින් WhatsApp එකෙන් order කරන හැටි.",
+    "tags": [
+      "website",
+      "customer journey",
+      "WhatsApp",
+      "cake shop",
+      "වෙබ් අඩවි"
+    ],
+    "video": "videos/customer-journey.mp4",
+    "poster": "posters/customer-journey.jpg",
+    "seconds": 17,
+    "posted": {
+      "facebook": {
+        "date": "2026-12-16",
+        "time": "20:26",
+        "url": "https://www.facebook.com/share/1AJvhfWZqd/"
+      },
+      "tiktok": {
+        "date": "2026-12-16",
+        "time": "22:24",
+        "url": "https://vt.tiktok.com/ZSGm6L12M/"
+      },
+      "youtube": {
+        "date": "2026-12-16",
+        "time": "22:28",
+        "url": "https://youtube.com/shorts/DpjtjB93lhs"
+      }
+    }
   }
 ]
