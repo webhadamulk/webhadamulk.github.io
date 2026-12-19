@@ -280,5 +280,41 @@
         "url": "https://youtube.com/shorts/DpjtjB93lhs"
       }
     }
+  },
+  {
+    "id": "year-end-2026",
+    "date": "2026-12-19",
+    "project": "Websites",
+    "series": "Year end",
+    "title_si": "2026 ඉවර වෙන්න දවස් 12යි",
+    "title_en": "12 days left in 2026 — is your business online?",
+    "desc": "2027 අලුත්ම විදිහට පටන් ගන්න: website, chatbot, design. ජනවාරියට කලින් කතා කරමු.",
+    "tags": [
+      "year end",
+      "2027",
+      "website",
+      "chatbot",
+      "design"
+    ],
+    "video": "videos/year-end-2026.mp4",
+    "poster": "posters/year-end-2026.jpg",
+    "seconds": 12,
+    "posted": {
+      "facebook": {
+        "date": "2026-12-19",
+        "time": "21:14",
+        "url": "https://www.facebook.com/share/r/1KnLztdxtm/"
+      },
+      "tiktok": {
+        "date": "2026-12-19",
+        "time": "21:16",
+        "url": "https://vt.tiktok.com/ZSGbr3jc1/"
+      },
+      "youtube": {
+        "date": "2026-12-19",
+        "time": "21:23",
+        "url": "https://youtube.com/shorts/ChdffcSgxiI"
+      }
+    }
   }
 ]
