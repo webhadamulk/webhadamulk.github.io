@@ -1,5 +1,23 @@
 [
   {
+    "id": "ask-me-anything",
+    "date": "2026-12-20",
+    "topic": "Engagement",
+    "kind": "Photo",
+    "title": "Ask me anything: website, chatbot, design",
+    "caption": "🙋 ASK ME ANYTHING!\nWebsite, chatbot, design ගැන ඕනෙම ප්‍රශ්නයක් comment කරන්න 👇\nඅපි හැම එකකටම උත්තර දෙනවා 💯\n\n\"කීයක් යනවද?\" \"කොච්චර කල් යනවද?\" \"මගේ business එකට ගැළපෙනවද?\" 😉\n\nWhatsApp 💬 074 286 9436 · Call 📞 078 419 0850\n👉 https://wa.me/94742869436?text=Hi!%20I%20saw%20your%20post\n\n#askmeanything #website #chatbot #design #srilanka #lka",
+    "images": [
+      "posts/ask-me-anything-1.jpg"
+    ],
+    "posted": {
+      "facebook": {
+        "date": "2026-12-20",
+        "time": "10:52",
+        "url": "https://web.facebook.com/share/p/1Hzb4UiJhH/"
+      }
+    }
+  },
+  {
     "id": "order-reply-tip",
     "date": "2026-12-19",
     "topic": "Business tips",
