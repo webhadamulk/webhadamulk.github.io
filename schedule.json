@@ -455,8 +455,12 @@
     ],
     "caption": "THIS or THAT 🤔\nCustomer කෙනෙක් ඔබව හොයන්නේ කොහොමද?\n\n📘 Facebook page එකෙන්\n🔍 Google search එකෙන්\n\nComment එකේ 📘 නැත්නම් 🔍 දාන්න 👇\n(ඇත්ත උත්තරේ: දෙකම! 😉 ඒ නිසා දෙකේම ඉන්න ඕනෙ)\nWhatsApp 💬 074 286 9436 · Call 📞 078 419 0850\n👉 https://wa.me/94742869436?text=Hi!%20I%20saw%20your%20post\n\n#thisorthat #facebook #google #srilanka #smallbusiness #lka",
     "note": "Get WhatsApp messages ON · Boost OFF · Story poll: 📘 Facebook / 🔍 Google · (දෙසැ 18 සිට මාරු කළා)",
-    "shared": {},
-    "links": {}
+    "shared": {
+      "facebook": true
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/permalink.php?story_fbid=pfbid0MhnL54VgxSaCRJ3HihtjpPtUeXvTubrEAaaVYqV2Vgw5R4kHoaePwcLeRRbNXETCl&id=61596735568952"
+    }
   },
   {
     "id": "w4-reel-yearend",
