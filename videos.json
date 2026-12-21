@@ -316,5 +316,29 @@
         "url": "https://youtube.com/shorts/ChdffcSgxiI"
       }
     }
+  },
+  {
+    "id": "myth-vs-fact",
+    "date": "2026-12-21",
+    "project": "Websites",
+    "series": "Myth vs Fact",
+    "title_si": "Website ගැන බොරු 3ක්",
+    "title_en": "3 myths about websites",
+    "desc": "මාස ගාණක් යනවද? Facebook page එක ඇතිද? Maintain කරන්න අමාරුද? ඇත්ත මෙන්න.",
+    "tags": [
+      "website",
+      "myth vs fact",
+      "small business"
+    ],
+    "video": "videos/myth-vs-fact.mp4",
+    "poster": "posters/myth-vs-fact.jpg",
+    "seconds": 13,
+    "posted": {
+      "facebook": {
+        "date": "2026-12-21",
+        "time": "21:45",
+        "url": "https://web.facebook.com/share/r/1Cb7V83cWT/"
+      }
+    }
   }
 ]
