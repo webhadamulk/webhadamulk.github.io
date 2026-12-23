@@ -591,11 +591,13 @@
     "note": "Video එකේ sound නෑ — trending music එකක් එකතු කරන්න · FB එකේ Create → Reel · Get WhatsApp messages ON · Boost OFF",
     "shared": {
       "facebook": true,
-      "tiktok": true
+      "tiktok": true,
+      "youtube": true
     },
     "links": {
       "facebook": "https://www.facebook.com/share/r/1ASmkDweMJ/",
-      "tiktok": "https://vt.tiktok.com/ZSGw22jw2/"
+      "tiktok": "https://vt.tiktok.com/ZSGw22jw2/",
+      "youtube": "https://youtube.com/shorts/SrghqkkeujY"
     },
     "ytTitle": "Christmas eve messages flood 🎄 → 24/7 chatbot 🤖 #shorts"
   },
