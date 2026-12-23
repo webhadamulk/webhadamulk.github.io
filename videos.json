@@ -350,5 +350,29 @@
         "url": "https://youtube.com/shorts/Ask9NQ7hlHw"
       }
     }
+  },
+  {
+    "id": "christmas-rush",
+    "date": "2026-12-23",
+    "project": "Chatbots",
+    "series": "Christmas",
+    "title_si": "Christmas eve messages flood → 24/7 chatbot",
+    "title_en": "Christmas eve message flood, handled by a 24/7 chatbot",
+    "desc": "Christmas eve රෑ 10:30 — messages ගොඩක්. Chatbot එකක් තිබ්බොත් හැම එකකටම ඉබේම උත්තර.",
+    "tags": [
+      "chatbot",
+      "christmas",
+      "small business"
+    ],
+    "video": "videos/christmas-rush.mp4",
+    "poster": "posters/christmas-rush.jpg",
+    "seconds": 15,
+    "posted": {
+      "facebook": {
+        "date": "2026-12-23",
+        "time": "20:02",
+        "url": "https://www.facebook.com/share/r/1ASmkDweMJ/"
+      }
+    }
   }
 ]
