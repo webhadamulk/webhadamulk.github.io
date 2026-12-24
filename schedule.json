@@ -616,8 +616,12 @@
     ],
     "caption": "🎄 සුබ නත්තලක්!\nඔබටත් ඔබේ පවුලේ හැමෝටමත් සාමය, සතුට සහ සමෘද්ධිය පිරුණු නත්තලක් වේවා ✨\n\nමේ අවුරුද්දේ අපිත් එක්ක හිටපු හැමෝටම ස්තූතියි 🙏\n\n#merrychristmas #christmas2026 #srilanka #lka",
     "note": "Get WhatsApp messages OFF කළාට කමක් නෑ (greeting post එකක්) · Boost OFF",
-    "shared": {},
-    "links": {}
+    "shared": {
+      "facebook": true
+    },
+    "links": {
+      "facebook": "https://web.facebook.com/share/p/1eBJpUJzjD/"
+    }
   },
   {
     "id": "w5-reel-recap",

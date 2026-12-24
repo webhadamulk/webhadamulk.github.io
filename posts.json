@@ -345,5 +345,24 @@
         "url": "https://www.facebook.com/share/p/1ANsJFSzyg/"
       }
     }
+  },
+  {
+    "id": "christmas-greeting",
+    "date": "2026-12-24",
+    "time": "20:07",
+    "topic": "Greeting",
+    "kind": "Photo",
+    "title": "සුබ නත්තලක්!",
+    "caption": "🎄 සුබ නත්තලක්!\nඔබටත් ඔබේ පවුලේ හැමෝටමත් සාමය, සතුට සහ සමෘද්ධිය පිරුණු නත්තලක් වේවා ✨\n\nමේ අවුරුද්දේ අපිත් එක්ක හිටපු හැමෝටම ස්තූතියි 🙏\n\n#merrychristmas #christmas2026 #srilanka #lka",
+    "images": [
+      "posts/christmas-greeting-1.jpg"
+    ],
+    "posted": {
+      "facebook": {
+        "date": "2026-12-24",
+        "time": "20:07",
+        "url": "https://web.facebook.com/share/p/1eBJpUJzjD/"
+      }
+    }
   }
 ]
