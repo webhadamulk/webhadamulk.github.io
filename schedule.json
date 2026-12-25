@@ -642,11 +642,13 @@
     "note": "Video එකේ sound නෑ — trending music එකක් එකතු කරන්න · FB එකේ Create → Reel · Get WhatsApp messages ON · Boost OFF",
     "shared": {
       "facebook": true,
-      "tiktok": true
+      "tiktok": true,
+      "youtube": true
     },
     "links": {
       "facebook": "https://www.facebook.com/share/r/18eWpJW1DE/",
-      "tiktok": "https://vt.tiktok.com/ZSteYAXnt/"
+      "tiktok": "https://vt.tiktok.com/ZSteYAXnt/",
+      "youtube": "https://youtube.com/shorts/ysmjQ1IIkow"
     },
     "ytTitle": "2026 දී අපි හැදුවේ… 🎄 Websites · Chatbots · Systems #shorts"
   },
