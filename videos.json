@@ -384,5 +384,31 @@
         "url": "https://youtube.com/shorts/SrghqkkeujY"
       }
     }
+  },
+  {
+    "id": "recap-2026",
+    "date": "2026-12-25",
+    "project": "Websites",
+    "series": "Year end",
+    "title_si": "2026 දී අපි හැදුවේ…",
+    "title_en": "What we built in 2026",
+    "desc": "Tuition class system, Sinhala chatbots, websites — 2026 recap. සුබ නත්තලක්!",
+    "tags": [
+      "2026 recap",
+      "website",
+      "chatbot",
+      "class system",
+      "christmas"
+    ],
+    "video": "videos/recap-2026.mp4",
+    "poster": "posters/recap-2026.jpg",
+    "seconds": 20,
+    "posted": {
+      "facebook": {
+        "date": "2026-12-25",
+        "time": "19:21",
+        "url": "https://www.facebook.com/share/r/18eWpJW1DE/"
+      }
+    }
   }
 ]
