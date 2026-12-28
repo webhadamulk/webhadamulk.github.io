@@ -714,8 +714,12 @@
     ],
     "caption": "2026 ගැන පොඩ්ඩක් ආපසු හැරී බලමු 🌿\nඔබේ customers ලා ඔබව හොයාගත්තේ කොහොමද?\n\nA 📘 Facebook\nB 💬 WhatsApp\nC 🗣️ යාළුවෝ කියලා\nD 🔎 Google\n\nComment එකේ අකුර ලියන්න 👇 (honest answers only ☺)\nWhatsApp 💬 074 286 9436 · Call 📞 078 419 0850\n👉 https://wa.me/94742869436?text=Hi!%20I%20saw%20your%20post\n\n#2026 #smallbusiness #srilanka #lka",
     "note": "Get WhatsApp messages ON · Boost OFF · Story: Quiz sticker A/B/C/D",
-    "shared": {},
-    "links": {}
+    "shared": {
+      "facebook": true
+    },
+    "links": {
+      "facebook": "https://web.facebook.com/share/p/1TTAg9k5tf/"
+    }
   },
   {
     "id": "w6-reel-morning",
