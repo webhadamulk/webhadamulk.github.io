@@ -740,11 +740,13 @@
     "note": "Video එකේ sound නෑ — calm/lofi music එකක් එකතු කරන්න · FB එකේ Create → Reel · Get WhatsApp messages ON · Boost OFF",
     "shared": {
       "facebook": true,
-      "tiktok": true
+      "tiktok": true,
+      "youtube": true
     },
     "links": {
       "facebook": "https://www.facebook.com/share/r/1E35TiF8ti/",
-      "tiktok": "https://vt.tiktok.com/ZStrhJfbc/"
+      "tiktok": "https://vt.tiktok.com/ZStrhJfbc/",
+      "youtube": "https://youtube.com/shorts/mPoJo9AQTz4"
     },
     "ytTitle": "Slow mornings, busy business ☕🌅 Website + Chatbot #shorts"
   },
