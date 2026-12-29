@@ -420,5 +420,29 @@
         "url": "https://youtube.com/shorts/ysmjQ1IIkow"
       }
     }
+  },
+  {
+    "id": "slow-morning",
+    "date": "2026-12-29",
+    "project": "Websites",
+    "series": "New Year",
+    "title_si": "Slow mornings, busy business",
+    "title_en": "Slow mornings, busy business",
+    "desc": "උදේ හයට ඔබ තේ බොද්දී website එකට orders, chatbot එක උත්තර දෙනවා. ඔබට තියෙන්නේ confirm කරන්න විතරයි.",
+    "tags": [
+      "website",
+      "chatbot",
+      "small business"
+    ],
+    "video": "videos/slow-morning.mp4",
+    "poster": "posters/slow-morning.jpg",
+    "seconds": 14,
+    "posted": {
+      "facebook": {
+        "date": "2026-12-29",
+        "time": "21:37",
+        "url": "https://www.facebook.com/share/r/1E35TiF8ti/"
+      }
+    }
   }
 ]
