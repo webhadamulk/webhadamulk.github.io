@@ -454,5 +454,29 @@
         "url": "https://youtube.com/shorts/mPoJo9AQTz4"
       }
     }
+  },
+  {
+    "id": "countdown-2027",
+    "date": "2026-12-31",
+    "project": "Websites",
+    "series": "New Year",
+    "title_si": "Goodbye 2026 → 2027",
+    "title_en": "Goodbye 2026, hello 2027",
+    "desc": "ඔබේ messages, likes, shares සහ විශ්වාසයට ස්තූතියි. 3… 2… 1… 2027 හමුවෙමු!",
+    "tags": [
+      "2027",
+      "new year",
+      "thank you"
+    ],
+    "video": "videos/countdown-2027.mp4",
+    "poster": "posters/countdown-2027.jpg",
+    "seconds": 10,
+    "posted": {
+      "tiktok": {
+        "date": "2026-12-31",
+        "time": "23:30",
+        "url": "https://vt.tiktok.com/YSJDrcmfu5/"
+      }
+    }
   }
 ]
