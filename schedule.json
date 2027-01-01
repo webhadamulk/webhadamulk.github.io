@@ -819,8 +819,12 @@
     ],
     "caption": "🌅 සුබ නව වසරක්!\nඔබටත් ඔබේ පවුලේ හැමෝටමත් සාමය, සෞඛ්‍යය සහ සාර්ථකත්වය පිරුණු අලුත් අවුරුද්දක් වේවා ✨\n\nhello, 2027 🤍\n\n#happynewyear #2027 #srilanka #lka",
     "note": "Greeting post එකක් — Boost OFF",
-    "shared": {},
-    "links": {}
+    "shared": {
+      "facebook": true
+    },
+    "links": {
+      "facebook": "https://www.facebook.com/share/p/1DXZXCqApw/"
+    }
   },
   {
     "id": "w6-greeting-tip",

@@ -446,5 +446,24 @@
         "url": "https://www.facebook.com/share/1A2pKM9LH7/"
       }
     }
+  },
+  {
+    "id": "new-year-2027",
+    "date": "2027-01-01",
+    "time": "15:02",
+    "topic": "Greeting",
+    "kind": "Photo",
+    "title": "සුබ නව වසරක් 2027!",
+    "caption": "🌅 සුබ නව වසරක්!\nඔබටත් ඔබේ පවුලේ හැමෝටමත් සාමය, සෞඛ්‍යය සහ සාර්ථකත්වය පිරුණු අලුත් අවුරුද්දක් වේවා ✨\n\nhello, 2027 🤍\n\n#happynewyear #2027 #srilanka #lka",
+    "images": [
+      "posts/new-year-2027-1.jpg"
+    ],
+    "posted": {
+      "facebook": {
+        "date": "2027-01-01",
+        "time": "15:02",
+        "url": "https://www.facebook.com/share/p/1DXZXCqApw/"
+      }
+    }
   }
 ]
